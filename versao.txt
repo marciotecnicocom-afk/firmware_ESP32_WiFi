@@ -1,3 +1,0 @@
-version=1.7
-size=1404336
-sha256=a0b0fde8c4eb34cdff67f9134ad0c6ecff4f6fbceb88a0e2875f3773f09652cd
